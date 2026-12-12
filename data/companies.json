@@ -1,0 +1,53 @@
+{
+  "company_profile": {
+    "nome": "TechNova S.p.A.",
+    "settore": "Tecnologia e servizi software",
+    "partita_iva": "12345678901",
+    "valuta": "EUR",
+    "note": "Azienda italiana fittizia operante nello sviluppo di soluzioni software B2B."
+  },
+  "financial_statements": [
+    {
+      "Anno": 2023,
+      "Ricavi": 12500000.0,
+      "EBITDA": 1800000.0,
+      "EBIT": 1100000.0,
+      "Utile_Netto": 700000.0,
+      "Attivita_Correnti": 5500000.0,
+      "Rimanenze": 1200000.0,
+      "Totale_Attivo": 14000000.0,
+      "Passivita_Correnti": 3800000.0,
+      "Debiti_Finanziari": 4000000.0,
+      "Totale_Debiti": 7200000.0,
+      "Patrimonio_Netto": 6800000.0
+    },
+    {
+      "Anno": 2024,
+      "Ricavi": 14200000.0,
+      "EBITDA": 2300000.0,
+      "EBIT": 1500000.0,
+      "Utile_Netto": 1000000.0,
+      "Attivita_Correnti": 6300000.0,
+      "Rimanenze": 1350000.0,
+      "Totale_Attivo": 15500000.0,
+      "Passivita_Correnti": 4200000.0,
+      "Debiti_Finanziari": 4200000.0,
+      "Totale_Debiti": 7800000.0,
+      "Patrimonio_Netto": 7700000.0
+    },
+    {
+      "Anno": 2025,
+      "Ricavi": 16100000.0,
+      "EBITDA": 2900000.0,
+      "EBIT": 2000000.0,
+      "Utile_Netto": 1350000.0,
+      "Attivita_Correnti": 7100000.0,
+      "Rimanenze": 1500000.0,
+      "Totale_Attivo": 17200000.0,
+      "Passivita_Correnti": 4600000.0,
+      "Debiti_Finanziari": 4100000.0,
+      "Totale_Debiti": 8200000.0,
+      "Patrimonio_Netto": 9000000.0
+    }
+  ]
+}
